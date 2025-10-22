@@ -8,6 +8,11 @@ requirements = []
 [contracts.ad-campaign-core]
 path = 'contracts/ad-campaign-core.clar'
 clarity_version = 3
+epoch = '3.2'
+
+[contracts.ad-performance-tracker]
+path = 'contracts/ad-performance-tracker.clar'
+clarity_version = 3
 epoch = 'latest'
 [repl.analysis]
 passes = ['check_checker']
