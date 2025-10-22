@@ -73,4 +73,9 @@ plan:
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
             path: contracts/ad-performance-tracker.clar
             clarity-version: 3
+        - emulated-contract-publish:
+            contract-name: ad-verification-ledger
+            emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            path: contracts/ad-verification-ledger.clar
+            clarity-version: 3
       epoch: "3.2"
